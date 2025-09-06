@@ -1,0 +1,15 @@
+html, body{
+    background:rgb(242, 209, 249);
+    background: linear-gradient(90deg, rgb(242 209 248) 0%, rgb(150 212 221/  65%) 100%, rgb(245 227 247));
+}
+.img-logo{
+    height: 5rem;
+}
+.form-container .card{
+    border-radius: 5px;
+    box-shadow: 10px 16px 12px -9px rgba(0, 0, 0, 0.22);
+}
+div#loader-container{
+    display: flex;
+    justify-content: center;
+}
